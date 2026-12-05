@@ -1,4 +1,4 @@
-import app from '../APP.JS/app.js';
+import app from './APP.JS/app.js';
 
 const PORT = 3003;
 
